@@ -1,0 +1,55 @@
+.admin-panel-container{padding:8px}
+.admin-panel-container h2{color:#0f172a;font-size:26px;margin-bottom:6px;text-align:center}
+.panel-description{color:var(--muted);text-align:center;margin-bottom:20px;font-size:13px}
+
+/* Admin login */
+.admin-login{max-width:440px;margin:20px auto 28px;padding:22px;background:linear-gradient(135deg,var(--surface) 0%,rgba(255,255,255,0.5) 100%);border-radius:12px;border:1px solid rgba(79,70,229,0.08);box-shadow:0 8px 24px rgba(79,70,229,0.06);display:flex;flex-direction:column;gap:12px}
+.admin-login h3{margin:0 0 8px;font-size:18px;font-weight:800;text-align:center;color:#0f172a}
+.admin-login input{padding:11px 12px;border-radius:10px;border:1px solid rgba(15,23,42,0.08);font-size:14px;transition:all .12s ease}
+.admin-login input::placeholder{color:rgba(107,114,128,0.6)}
+.admin-login input:focus{outline:none;border-color:rgba(79,70,229,0.8);box-shadow:0 10px 24px rgba(79,70,229,0.08)}
+.admin-login button{padding:11px 16px;border-radius:10px;border:none;background:linear-gradient(90deg,var(--brand-1),var(--brand-2));color:white;font-weight:800;cursor:pointer;transition:all .12s ease}
+.admin-login button:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(79,70,229,0.2)}
+.admin-login button:active{transform:translateY(0)}
+
+.admin-actions{display:flex;justify-content:flex-end;margin:12px 0 16px}
+.logout-button{padding:9px 16px;border-radius:10px;border:1px solid rgba(239,68,68,0.12);background:transparent;color:var(--danger);font-weight:700;cursor:pointer;transition:all .12s ease}
+.logout-button:hover{background:rgba(239,68,68,0.08);transform:translateY(-1px)}
+
+.controls-section{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.search-box,.filter-box{display:flex;gap:8px;flex:1;min-width:220px}
+.search-box input,.filter-box input{flex:1;padding:10px 12px;border:1px solid rgba(15,23,42,0.06);border-radius:10px;font-size:14px;transition:all .12s ease}
+.search-box input:focus,.filter-box input:focus{outline:none;border-color:rgba(79,70,229,0.8);box-shadow:0 6px 18px rgba(79,70,229,0.06)}
+
+.search-button,.filter-button,.reset-button{padding:10px 16px;border-radius:10px;border:none;font-weight:700;cursor:pointer;transition:all .12s ease}
+.search-button{background:linear-gradient(90deg,var(--brand-1),var(--brand-2));color:white}
+.search-button:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(79,70,229,0.2)}
+.filter-button{background:linear-gradient(90deg,var(--success),#059669);color:white}
+.filter-button:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(22,163,74,0.2)}
+.reset-button{background:rgba(107,114,128,0.08);color:var(--muted);border:1px solid rgba(107,114,128,0.12)}
+.reset-button:hover{background:rgba(107,114,128,0.12)}
+
+.stats-section{display:flex;gap:14px;margin-bottom:16px}
+.stat-card{background:linear-gradient(135deg,var(--brand-1) 0%,var(--brand-2) 100%);color:white;padding:18px;border-radius:12px;text-align:center;flex:1;box-shadow:0 8px 20px rgba(79,70,229,0.12)}
+.stat-card h3{font-size:28px;font-weight:800;margin-bottom:4px}
+.stat-card p{font-size:13px;opacity:0.95}
+
+.visitor-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.visitor-card{background:var(--surface);border:1px solid rgba(15,23,42,0.04);border-radius:12px;padding:16px;transition:all .16s ease}
+.visitor-card:hover{transform:translateY(-6px);box-shadow:0 12px 32px rgba(2,6,23,0.08);border-color:rgba(79,70,229,0.1)}
+
+.visitor-info h3{color:#0f172a;font-size:18px;margin-bottom:8px;font-weight:700}
+.visitor-info p{color:var(--muted);font-size:13px;margin-bottom:6px;line-height:1.45}
+
+.visitor-datetime{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.date-badge,.time-badge{background:rgba(79,70,229,0.12);color:var(--brand-1);padding:6px 10px;border-radius:8px;font-size:12px;font-weight:700}
+.time-badge{background:rgba(16,185,129,0.12);color:var(--success)}
+
+.visitor-actions{margin-top:12px;display:flex;justify-content:flex-end;gap:8px}
+.delete-button{padding:8px 14px;border-radius:8px;border:1px solid rgba(220,38,38,0.12);background:transparent;color:var(--danger);font-weight:700;cursor:pointer;transition:all .12s ease}
+.delete-button:hover{background:rgba(220,38,38,0.08);transform:translateY(-2px)}
+.delete-button:active{transform:translateY(0)}
+
+.empty-state{text-align:center;padding:40px 20px;color:var(--muted);font-size:16px}
+
+@media (max-width:768px){.admin-login{max-width:100%}.controls-section{flex-direction:column;gap:8px}.search-box,.filter-box{width:100%;min-width:auto}.reset-button{width:100%}.visitor-list{grid-template-columns:1fr}}
