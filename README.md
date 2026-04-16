@@ -35,3 +35,9 @@ Ideal for academic projects and real-world visitor management.
    ```bash
    cd SERVER
    npm install
+
+3. **setup frontend**
+    ```bash
+   cd CLIENT
+   npm install
+
